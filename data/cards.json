@@ -1,0 +1,20 @@
+[
+  {"card":"Akrobat","title":"Akrobat","cost":4,"type":"Troop"},
+  {"card":"AltinAfro","title":"Altın Afro","cost":4,"type":"Troop"},
+  {"card":"Baraj","title":"Baraj","cost":3,"type":"Building"},
+  {"card":"Bek","title":"Bek","cost":2,"type":"Troop"},
+  {"card":"CiftKanat","title":"Çift Kanat","cost":4,"type":"Troop"},
+  {"card":"Duduk","title":"Düdük","cost":2,"type":"Spell"},
+  {"card":"Falsocu","title":"Falsocu","cost":4,"type":"Troop"},
+  {"card":"Firtina","title":"Fırtına","cost":3,"type":"Spell"},
+  {"card":"Gencler","title":"Gençler","cost":3,"type":"Troop"},
+  {"card":"Golcu","title":"Golcü","cost":4,"type":"Troop"},
+  {"card":"GozlukluAvci","title":"Gözlüklü Avcı","cost":3,"type":"Troop"},
+  {"card":"Kanat","title":"Kanat","cost":3,"type":"Troop"},
+  {"card":"Kesici","title":"Kesici","cost":4,"type":"Troop"},
+  {"card":"Kule","title":"Kafacı Kule","cost":4,"type":"Troop"},
+  {"card":"MuzOrta","title":"Muz Orta","cost":5,"type":"Troop"},
+  {"card":"OrtaSaha","title":"Orta Saha","cost":3,"type":"Troop"},
+  {"card":"Stoper","title":"Stoper","cost":3,"type":"Troop"},
+  {"card":"TikiTaka","title":"Tiki-Taka","cost":4,"type":"Troop"}
+]
